@@ -1,25 +1,27 @@
-import logo from './logo.svg';
+import Nav from "./compo/nav";
 import './App.css';
+import React from 'react';
+import './index.css';
+import Offres from "./compo/offres";
+import Acceuil from "./compo/acceuil";
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import Contact from './compo/contact';
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+export default function App(){
+  return(
+    <Router>
+      <Nav />
+      <Routes>
+        <Route path="/" element={<Acceuil />} />
+        <Route path="/offres" element={<Offres />} />
+  <Route path="/contact" element={<Contact />} />
+        <Route path="/services" element={<h1>Services Page</h1>} />
+
+      </Routes>
+    </Router>
+
+
+
+  )
+
 }
-
-export default App;
