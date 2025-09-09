@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 export default function Contact() {
   return (
-    <div className="relative min-h-screen w-full flex items-center justify-center overflow-hidden p-6">
+    <div className="relative min-h-screen w-full flex items-center justify-center overflow-hidden p-7">
 
       {/* Background image */}
       <motion.img

@@ -1,6 +1,7 @@
 import Nav from "./compo/nav";
 import './App.css';
 import React from 'react';
+import Service from "./compo/service";
 import './index.css';
 import Offres from "./compo/offres";
 import Acceuil from "./compo/acceuil";
@@ -15,7 +16,7 @@ export default function App(){
         <Route path="/" element={<Acceuil />} />
         <Route path="/offres" element={<Offres />} />
   <Route path="/contact" element={<Contact />} />
-        <Route path="/services" element={<h1>Services Page</h1>} />
+        <Route path="/services" element={<Service />} />
 
       </Routes>
     </Router>

@@ -76,7 +76,7 @@ export default function Offres() {
               <li className="font-semibold ">Expédition du dossier au WES</li>
             </ul>
             <div className="flex justify-center mt-8">
-              <CTAButton onClick={() => navigate("/contact")} />
+              <CTAButton onClick={() => navigate("/contact")} />                       
             </div>
           </motion.div>
         </div>
